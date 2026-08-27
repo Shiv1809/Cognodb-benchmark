@@ -1,0 +1,62 @@
+[
+  {
+    "database": "CognoDB",
+    "workload": "3hop_traversal",
+    "queries": 1000,
+    "warmup_per_id": 2,
+    "iterations_per_id": 10,
+    "p50_ms": 989.1802999773063,
+    "p95_ms": 4839.472295017913,
+    "mean_ms": 1595.5255836975994,
+    "min_ms": 277.99500001128763,
+    "max_ms": 34316.36580009945
+  },
+  {
+    "database": "Neo4j",
+    "workload": "3hop_traversal",
+    "queries": 1000,
+    "warmup_per_id": 2,
+    "iterations_per_id": 10,
+    "p50_ms": 30.328150023706257,
+    "p95_ms": 134.69093993189745,
+    "mean_ms": 39.66666999890003,
+    "min_ms": 0.9122999617829919,
+    "max_ms": 236.43679998349398
+  },
+  {
+    "database": "Memgraph",
+    "workload": "3hop_traversal",
+    "queries": 1000,
+    "warmup_per_id": 2,
+    "iterations_per_id": 10,
+    "p50_ms": 22.494800039567053,
+    "p95_ms": 102.97493493417278,
+    "mean_ms": 29.461484300438315,
+    "min_ms": 1.3423999771475792,
+    "max_ms": 226.30440001375973
+  },
+  {
+    "database": "ArangoDB",
+    "workload": "3hop_traversal",
+    "queries": 1000,
+    "warmup_per_id": 2,
+    "iterations_per_id": 10,
+    "p50_ms": 67.91315000737086,
+    "p95_ms": 1115.1706100907177,
+    "mean_ms": 185.77356540085748,
+    "min_ms": 43.072700034826994,
+    "max_ms": 1978.9661999093369
+  },
+  {
+    "database": "FalkorDB",
+    "workload": "3hop_traversal",
+    "queries": 1000,
+    "warmup_per_id": 2,
+    "iterations_per_id": 10,
+    "p50_ms": 2.689399989321828,
+    "p95_ms": 5.333664984209463,
+    "mean_ms": 2.795900098630227,
+    "min_ms": 0.8327999385073781,
+    "max_ms": 13.476699939928949
+  }
+]

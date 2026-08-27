@@ -1,0 +1,15 @@
+benchmark:
+  warmup_iterations: 20
+  measured_iterations: 100
+
+  traversal:
+    depths:
+      - 1
+      - 2
+      - 3
+
+  concurrency:
+    clients:
+      - 1
+      - 10
+      - 40

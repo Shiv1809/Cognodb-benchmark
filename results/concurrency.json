@@ -1,0 +1,137 @@
+[
+  {
+    "database": "CognoDB",
+    "clients": 1,
+    "queries": 100,
+    "elapsed_seconds": 32.212352599948645,
+    "throughput_qps": 3.1043991490444394,
+    "p50_ms": 318.8231500098482,
+    "p95_ms": 327.97586995875463
+  },
+  {
+    "database": "CognoDB",
+    "clients": 10,
+    "queries": 1000,
+    "elapsed_seconds": 43.06782120000571,
+    "throughput_qps": 23.21919178023957,
+    "p50_ms": 406.52860002592206,
+    "p95_ms": 480.1645250699946
+  },
+  {
+    "database": "CognoDB",
+    "clients": 40,
+    "queries": 4000,
+    "elapsed_seconds": 96.66532879997976,
+    "throughput_qps": 41.37988304241755,
+    "p50_ms": 400.8682999992743,
+    "p95_ms": 2320.333915075754
+  },
+  {
+    "database": "Neo4j",
+    "clients": 1,
+    "queries": 100,
+    "elapsed_seconds": 1.9629603999201208,
+    "throughput_qps": 50.94346274334893,
+    "p50_ms": 6.467900006100535,
+    "p95_ms": 9.568234987091271
+  },
+  {
+    "database": "Neo4j",
+    "clients": 10,
+    "queries": 1000,
+    "elapsed_seconds": 2.0504360999912024,
+    "throughput_qps": 487.70112855713506,
+    "p50_ms": 14.635399973485619,
+    "p95_ms": 24.564480042317875
+  },
+  {
+    "database": "Neo4j",
+    "clients": 40,
+    "queries": 4000,
+    "elapsed_seconds": 6.869007900008,
+    "throughput_qps": 582.32572421344,
+    "p50_ms": 55.36285002017394,
+    "p95_ms": 101.86073998338546
+  },
+  {
+    "database": "Memgraph",
+    "clients": 1,
+    "queries": 100,
+    "elapsed_seconds": 0.7214661000762135,
+    "throughput_qps": 138.6066510809535,
+    "p50_ms": 5.053750006482005,
+    "p95_ms": 12.022169987903906
+  },
+  {
+    "database": "Memgraph",
+    "clients": 10,
+    "queries": 1000,
+    "elapsed_seconds": 1.4294798000482842,
+    "throughput_qps": 699.5551808190802,
+    "p50_ms": 12.049700017087162,
+    "p95_ms": 24.616195005364716
+  },
+  {
+    "database": "Memgraph",
+    "clients": 40,
+    "queries": 4000,
+    "elapsed_seconds": 5.1599307000869885,
+    "throughput_qps": 775.2042096093589,
+    "p50_ms": 45.01539998454973,
+    "p95_ms": 87.91456001927146
+  },
+  {
+    "database": "ArangoDB",
+    "clients": 1,
+    "queries": 100,
+    "elapsed_seconds": 5.347339899977669,
+    "throughput_qps": 18.700887145853137,
+    "p50_ms": 52.51815001247451,
+    "p95_ms": 61.871770082507275
+  },
+  {
+    "database": "ArangoDB",
+    "clients": 10,
+    "queries": 1000,
+    "elapsed_seconds": 5.505737099912949,
+    "throughput_qps": 181.62872324866564,
+    "p50_ms": 53.040700033307076,
+    "p95_ms": 63.530554907629266
+  },
+  {
+    "database": "ArangoDB",
+    "clients": 40,
+    "queries": 4000,
+    "elapsed_seconds": 8.213099600048736,
+    "throughput_qps": 487.0268467189007,
+    "p50_ms": 73.32744996529073,
+    "p95_ms": 119.32007994037122
+  },
+  {
+    "database": "FalkorDB",
+    "clients": 1,
+    "queries": 100,
+    "elapsed_seconds": 0.6836769999936223,
+    "throughput_qps": 146.2679013641425,
+    "p50_ms": 2.522599941585213,
+    "p95_ms": 7.919899915577841
+  },
+  {
+    "database": "FalkorDB",
+    "clients": 10,
+    "queries": 1000,
+    "elapsed_seconds": 0.508450899971649,
+    "throughput_qps": 1966.7582455961028,
+    "p50_ms": 3.7978499894961715,
+    "p95_ms": 8.441165008116513
+  },
+  {
+    "database": "FalkorDB",
+    "clients": 40,
+    "queries": 4000,
+    "elapsed_seconds": 1.6285772999981418,
+    "throughput_qps": 2456.1314958796024,
+    "p50_ms": 12.191600049845874,
+    "p95_ms": 25.748840015148748
+  }
+]
